@@ -2,9 +2,13 @@ int num = 123_456_789; // [Integer with underscore](https://docs.oracle.com/java
 
 float num = 12.34f; //suffix `f`
 
-`String` is reference type
+* `int, boolean, char, short, float, long` and `double` are known as primitive types
+* `String` is reference type
+* Primitive using `==`, reference type using `equals()`
+* [Primitive vs Reference type](https://javarevisited.blogspot.com/2015/09/difference-between-primitive-and-reference-variable-java.html#ixzz3xVBhi2cr)
 
 `final` 
 * make a variable to be constant
 * make a class cannot be overridden by subclass
 * make a class inherited
+
