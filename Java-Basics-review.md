@@ -6,6 +6,7 @@ float num = 12.34f; //suffix `f`
 * `String` is reference type
 * Primitive using `==`, reference type using `equals()`
 * [Primitive vs Reference type](https://javarevisited.blogspot.com/2015/09/difference-between-primitive-and-reference-variable-java.html#ixzz3xVBhi2cr)
+* // TODO heap vs stack, application performance and memory leaking
 
 `final` 
 * make a variable to be constant
