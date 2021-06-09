@@ -30,11 +30,11 @@ class Main {
 ```
 
 Array 
-* `type`[], e.g. int[]
-* reference type
+* `type`[], e.g. int[]`
+* reference type, array's value could primitive type/reference type. `int[]/String[]`
 * Initialization 
  
- >  int[] num = new int[5];
+ > int[] num = new int[5];
  > int[] num = new int[] {1,2,3,4,5,6};
  > int[] num = {1,2,3,4,5};
 * `.length`
