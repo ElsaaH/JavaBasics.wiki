@@ -49,3 +49,9 @@ public class Main {
 }
 ```
 
+[Java String format](https://www.javatpoint.com/java-string-format)
+> System.out.printf("%.2f\n", d); 
+
+Java user input Scanner
+>Scanner myObj = new Scanner(System.in); 
+
