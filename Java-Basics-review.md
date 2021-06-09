@@ -55,3 +55,4 @@ public class Main {
 Java user input Scanner
 >Scanner myObj = new Scanner(System.in); 
 
+Checking reference type equal to each other, using `equals()`
