@@ -15,6 +15,7 @@ float num = 12.34f; //suffix `f`
 
 left shift `<<`, right shift `>>` or `>>>`
 
+
 `Immutable`
 
 ```
@@ -24,6 +25,25 @@ class Main {
         String t = s;
         s = "world";
         System.out.println(t); // t printed `hello`
+    }
+}
+```
+
+Array 
+* `type`[], e.g. int[]
+* reference type
+* Initialization 
+ * int[] num = new int[5];
+ * int[] num = new int[] {1,2,3,4,5,6};
+ * int[] num = {1,2,3,4,5};
+* `.length`
+```
+public class Main {
+    public static void main(String[] args) {
+        String[] names = {"ABC", "XYZ", "zoo"};
+        String s = names[1];
+        names[1] = "cat";
+        System.out.println(s); // print `XYZ`
     }
 }
 ```
