@@ -13,3 +13,18 @@ float num = 12.34f; //suffix `f`
 * make a class cannot be overridden by subclass
 * make a class inherited
 
+left shift `<<`, right shift `>>` or `>>>`
+
+`Immutable`
+
+```
+class Main {
+    public static void main(String[] args) {
+        String s = "hello";
+        String t = s;
+        s = "world";
+        System.out.println(t); // t printed `hello`
+    }
+}
+```
+
