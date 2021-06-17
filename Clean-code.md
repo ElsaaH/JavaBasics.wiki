@@ -25,6 +25,6 @@ getAccountInfo(), getAccount().
 
 * if else while's body should only contain one line of code, that is a method, so the author thought a method should only have 1 ～ 2 level indentation.
 
-* Only do one thing in a method
+* Only do one thing in a method, please read the original $3.1 in the book
 
 
