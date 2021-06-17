@@ -1,0 +1,1 @@
+* Don't name a variable contains `Info` `Data`, e.g. ProductInfo, ProductData which is same as `a` `an` `the`
