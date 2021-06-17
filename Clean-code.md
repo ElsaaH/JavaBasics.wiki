@@ -1,4 +1,6 @@
 Reading Book -- Clean Code
+
+== Variable Naming == 
 * Don't name a variable contains `Info` `Data`, e.g. `ProductInfo`, `ProductData`. No difference between the two, another example is like:
 getAccountInfo(), getAccount().
 
@@ -11,4 +13,16 @@ getAccountInfo(), getAccount().
 * Class and Object name should be noun, e.g. Customer, WikiPage, Account. **Avoid** Manager, Processor verbs.
 
 * method name should be verbs or verb phrase
+
+* Keep your variable consistent, do not use similar words to cause confustion, like `manager` `controller` `driver`, it is hard to tell the difference between `DeviceManager` & `Protocal-Controller`
+
+* avoid ambiguity
+
+* Don't be afraid to use CS terms, only developer will read your code
+
+== Method ==
+* Try to make method small/short
+
+* if else while's body should only contain one line of code, that is a method
+
 
