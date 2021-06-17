@@ -1,1 +1,14 @@
-* Don't name a variable contains `Info` `Data`, e.g. ProductInfo, ProductData which is same as `a` `an` `the`
+Reading Book -- Clean Code
+* Don't name a variable contains `Info` `Data`, e.g. `ProductInfo`, `ProductData`. No difference between the two, another example is like:
+getAccountInfo(), getAccount().
+
+* If a variable is used very frequently, we should give it a variable name that easy to search. When scope is small, like in a for loop, we could use single letter variable, like `i` `j` `k`.
+
+* do not use variable name suffix like `m_desc`, more code you read, more attention on meaningful words.
+
+* Interface & Implementation for abstract factory name convention: `ShapeFactory & ShapeFactoryImpl`
+
+* Class and Object name should be noun, e.g. Customer, WikiPage, Account. **Avoid** Manager, Processor verbs.
+
+* method name should be verbs or verb phrase
+
