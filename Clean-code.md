@@ -23,6 +23,8 @@ getAccountInfo(), getAccount().
 == Method ==
 * Try to make method small/short
 
-* if else while's body should only contain one line of code, that is a method
+* if else while's body should only contain one line of code, that is a method, so the author thought a method should only have 1 ～ 2 level indentation.
+
+* Only do one thing in a method
 
 
