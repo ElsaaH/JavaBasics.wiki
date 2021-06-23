@@ -1,6 +1,6 @@
 Reading Book -- Clean Code
 
-== Variable Naming == 
+## Variable Naming
 * Don't name a variable contains `Info` `Data`, e.g. `ProductInfo`, `ProductData`. No difference between the two, another example is like:
 getAccountInfo(), getAccount().
 
@@ -20,7 +20,7 @@ getAccountInfo(), getAccount().
 
 * Don't be afraid to use CS terms, only developer will read your code
 
-== Method ==
+## Method 
 * Try to make method small/short
 
 * if else while's body should only contain one line of code, that is a method, so the author thought a method should only have 1 ～ 2 level indentation.
@@ -28,6 +28,9 @@ getAccountInfo(), getAccount().
 * Only do one thing in a method, please read the original $3.1 in the book
 
 * Abide by SLAP: Single Level of Abstraction Principle, [ref link](https://dzone.com/articles/slap-your-methods-and-dont-make-me-think) to explain this idea
+
+### How to write good `switch` statement
+
 
 
 
